@@ -1,0 +1,16 @@
+{
+  "build": {
+    "command": "bun run build",
+    "output": "out"
+  },
+  "routes": [
+    {
+      "pattern": "/_next/*",
+      "serve": "/_next/*"
+    },
+    {
+      "pattern": "/*",
+      "serve": "/index.html"
+    }
+  ]
+} 
